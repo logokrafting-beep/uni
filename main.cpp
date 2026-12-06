@@ -1,5 +1,5 @@
-﻿#include"/Projects/Visual/Visual Projects/uni-library/unirender.h"
-#include "/Projects/Visual/Visual Projects/uni-library/uni-sfml.h"
+﻿#include <uni-sfml.h>
+#include <unirender.h>
 
 using namespace uni;
 
@@ -20,7 +20,7 @@ int main() {
     while (!win.isWindowClosed()) {
         win.update();
         // update
-        pos = (Vec2f)win.getMousePosition();
+        pos = (Vec2f)win.mouseScreenPosition();
 
         // draw
         win.clear(color::unidark);
