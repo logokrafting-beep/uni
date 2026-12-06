@@ -1,0 +1,3 @@
+[submodule "external/unini"]
+	path = external/unini
+	url = https://github.com/logokrafting-beep/uni
