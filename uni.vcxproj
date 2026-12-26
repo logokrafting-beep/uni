@@ -17,7 +17,6 @@
       <Configuration>Release</Configuration>
       <Platform>x64</Platform>
     </ProjectConfiguration>
-
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
@@ -53,27 +52,24 @@
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
-
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <ImportGroup Label="ExtensionSettings">
   </ImportGroup>
-  <ImportGroup Label="Shared" >
+  <ImportGroup Label="Shared">
   </ImportGroup>
-    <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-      <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
-    </ImportGroup>
-    <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-      <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
-    </ImportGroup>
-    <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-      <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
-    </ImportGroup>
-    <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-      <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
-    </ImportGroup>
-
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
   <PropertyGroup Label="UserMacros" />
-
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
@@ -84,10 +80,10 @@
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
-       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <Manifest>
-       <EnableSegmentHeap>true</EnableSegmentHeap>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
@@ -102,10 +98,10 @@
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
-       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <Manifest>
-       <EnableSegmentHeap>true</EnableSegmentHeap>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
@@ -118,10 +114,10 @@
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
-       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <Manifest>
-       <EnableSegmentHeap>true</EnableSegmentHeap>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -136,14 +132,71 @@
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
-       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <Manifest>
-       <EnableSegmentHeap>true</EnableSegmentHeap>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
   </ItemDefinitionGroup>
-
-  <ItemGroup></ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" />
+    <None Include="third_party\stb\README.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="tests\test_util.h" />
+    <ClInclude Include="third_party\stb\stb_image.h" />
+    <ClInclude Include="third_party\stb\stb_image_write.h" />
+    <ClInclude Include="uni-bmp.h" />
+    <ClInclude Include="uni-core\uni_color.h" />
+    <ClInclude Include="uni-core\uni_core.h" />
+    <ClInclude Include="uni-core\uni_faze.h" />
+    <ClInclude Include="uni-core\uni_locale.h" />
+    <ClInclude Include="uni-core\uni_log.h" />
+    <ClInclude Include="uni-core\uni_manifest.h" />
+    <ClInclude Include="uni-core\uni_math.h" />
+    <ClInclude Include="uni-core\uni_meta.h" />
+    <ClInclude Include="uni-core\uni_random.h" />
+    <ClInclude Include="uni-core\uni_vec.h" />
+    <ClInclude Include="uni-png.h" />
+    <ClInclude Include="uni-render\uni-color\unicolor-bmp.h" />
+    <ClInclude Include="uni-render\uni-color\unicolor.h" />
+    <ClInclude Include="uni-render\uni-graphics\uni_3d.h" />
+    <ClInclude Include="uni-render\uni-graphics\uni_draw.h" />
+    <ClInclude Include="uni-render\uni-image\uni_bmp.h" />
+    <ClInclude Include="uni-render\uni-image\uni_faze.h" />
+    <ClInclude Include="uni-render\uni-image\uni_image.h" />
+    <ClInclude Include="uni-render\uni-image\uni_png.h" />
+    <ClInclude Include="uni-render\uni-model\uni_model.h" />
+    <ClInclude Include="uni-render\uni-sfml\uni_sfml.h" />
+    <ClInclude Include="uni-render\uni-sfml\uni_sfml_assets.h" />
+    <ClInclude Include="uni-render\uni-sfml\uni_sfml_draw.h" />
+    <ClInclude Include="uni-render\uni-sfml\uni_sfml_window.h" />
+    <ClInclude Include="uni-render\unigraphics.h" />
+    <ClInclude Include="uni-render\uniimage.h" />
+    <ClInclude Include="uni-render\unirender.h" />
+    <ClInclude Include="uni-sfml.h" />
+    <ClInclude Include="uni.h" />
+    <ClInclude Include="unigraphics.h" />
+    <ClInclude Include="uniimage.h" />
+    <ClInclude Include="unirender.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="examples\bmp_demo.cpp" />
+    <ClCompile Include="examples\core_demo.cpp" />
+    <ClCompile Include="examples\png_demo.cpp" />
+    <ClCompile Include="examples\sfml_demo.cpp" />
+    <ClCompile Include="tests\test_core.cpp" />
+    <ClCompile Include="tests\test_geometry.cpp" />
+    <ClCompile Include="tests\test_image.cpp" />
+    <ClCompile Include="tests\test_odr_extra.cpp" />
+    <ClCompile Include="tests\test_odr_main.cpp" />
+    <ClCompile Include="tests\test_png.cpp" />
+    <ClCompile Include="tests\test_sfml.cpp" />
+    <ClCompile Include="uni-render\uni-image\uni_stb_impl.cpp" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
